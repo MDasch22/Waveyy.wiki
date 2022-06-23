@@ -2,7 +2,7 @@
 
 ## 1. New account creation, login, log out, and guest/demo user login. 
 * Users can sign up, log in, and log out. 
-* Users can demo the site with the demo log in.
+* Users can demo the site with the demo login.
 * Users have access to certain features without logging in, 
 
 ## 2. Hosting on Heroku 
@@ -15,10 +15,10 @@
 ## README
 * Explanation of what the app is and what it aims to accomplish. 
 * Access to the steps to get the development environment set up. 
-* Technologies Used
+* Some of the technologies Used
 * Link to Live Site
 * Two features that showcase the developer's technical abilities.
 * Some challenges faced
 * Code snippets 
-* 
+
 
