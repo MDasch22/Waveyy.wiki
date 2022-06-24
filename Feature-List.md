@@ -7,9 +7,9 @@
 
 ## 2. Hosting on Heroku 
 
-## 3. (CRUD 1)
+## 3. Beaches(CRUD 1)
 
-## 4. (CRUD 2)
+## 4. Reviews(CRUD 2)
 
 
 ## README
