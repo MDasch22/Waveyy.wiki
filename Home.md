@@ -2,7 +2,7 @@
 
 This clone of [Yelp](https://www.yelp.com/)
 
-WaVeZ, a [Yelp](https://www.yelp.com/) clone, was designed to give users the ability to access a wide variety of different beach locations
+WaVeZ, a [Yelp](https://www.yelp.com/) clone, was designed to give users the ability to access a wide variety of different beach locations.
 
 ## [Feature List ](https://github.com/MDasch22/react-solo-project/wiki/Feature-List)
 
