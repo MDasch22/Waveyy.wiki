@@ -12,7 +12,7 @@
 * Users that are logged in will be able to add beaches. 
 * Users will be able to edit/delete their own beaches that they submitted.  
 
-## 4. Reviews(CRUD 2)
+## 4. Reviews
 * Logged in users will have the ability to read all reviews for specific beach.
 * Logged in users will be able to create new reviews. 
 * Logged in Users will be able to edit/delete their own reviews. 
