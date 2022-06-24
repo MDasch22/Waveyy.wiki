@@ -1,6 +1,6 @@
-# Welcome to the react-solo-project wiki!
+# Welcome to the WaVeZ!
 
-This example will be based on ....
+This clone of [Yelp](https://www.yelp.com/)
 
 ## [Feature List ](https://github.com/MDasch22/react-solo-project/wiki/Feature-List)
 
