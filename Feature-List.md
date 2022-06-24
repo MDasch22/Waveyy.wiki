@@ -1,4 +1,5 @@
 # Features Included: 
+Below is a list of functionalities that are featured on the site: 
 
 ## 1. New account creation, login, log out, and guest/demo user login. 
 * Users can sign up, log in, and log out. 
