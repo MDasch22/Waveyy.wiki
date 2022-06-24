@@ -3,7 +3,7 @@
 ## 1. New account creation, login, log out, and guest/demo user login. 
 * Users can sign up, log in, and log out. 
 * Users can demo the site with the demo login.
-* Users have access to certain features without logging in, 
+* Users have access a limited amount of features without logging in, signing up, or demoing the site. 
 
 ## 2. Hosting on Heroku 
 
