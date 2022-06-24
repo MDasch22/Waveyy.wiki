@@ -7,10 +7,15 @@
 
 ## 2. Hosting on Heroku 
 
-## 3. Beaches(CRUD 1)
+## 3. Beaches
+* Users that are logged in will be able to view all Beaches in the database.
+* Users that are logged in will be able to add beaches. 
+* Users will be able to edit/delete their own beaches that they submitted.  
 
 ## 4. Reviews(CRUD 2)
-
+* Logged in users will have the ability to read all reviews for specific beach.
+* Logged in users will be able to create new reviews. 
+* Logged in Users will be able to edit/delete their own reviews. 
 
 ## README
 * Explanation of what the app is and what it aims to accomplish. 
