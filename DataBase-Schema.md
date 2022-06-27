@@ -1,6 +1,7 @@
 # Database Schema
 
-![image](https://user-images.githubusercontent.com/95194326/175475004-deb5c135-b7b8-4394-8069-b2921ce98abe.png)
+![image](https://user-images.githubusercontent.com/95194326/175999845-4f589c26-e076-4df9-aa44-3255a34d210a.png)
+
 
 ## Users 
 | column name     | data type | details               |
@@ -31,6 +32,7 @@
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
+| coverImg    | varchar   | not null              |
 | ownerId     | integer   | not null              |
 | title       | varchar   | not null              |
 | description | text      | not null              |
