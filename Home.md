@@ -11,6 +11,8 @@ Schema of the PostgresQl Database.
 ## [API Routes](https://github.com/MDasch22/Waveyy/wiki/API-Routes)
 Routes allowing for connection to the backend database.
 
+## [Frontend Routes](https://github.com/MDasch22/Waveyy/wiki/Frontend-Routes)
+
 ## [State Shape ](https://github.com/MDasch22/react-solo-project/wiki/State-Shape)
 
 
