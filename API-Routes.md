@@ -11,7 +11,7 @@ Session API handles for ...
 
 ## User 
 Users API only handles for ...
-* ```GET /api/user```
+* ```POST /api/user```
    * Sign up user
 
 ## Reviews 
