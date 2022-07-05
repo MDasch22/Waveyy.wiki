@@ -12,6 +12,7 @@ Schema of the PostgresQl Database.
 Routes allowing for connection to the backend database.
 
 ## [Frontend Routes](https://github.com/MDasch22/Waveyy/wiki/Frontend-Routes)
+Routes that allow for react components to be rendered to the user.
 
 ## [State Shape ](https://github.com/MDasch22/react-solo-project/wiki/State-Shape)
 
