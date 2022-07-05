@@ -1,13 +1,15 @@
 # Welcome to the Waveyy!
 
-This clone of [Yelp](https://www.yelp.com/)
-
 Waveyy, a [Yelp](https://www.yelp.com/) clone, was designed to give users the ability to access a wide variety of different beach locations.
 
 ## [Feature List ](https://github.com/MDasch22/react-solo-project/wiki/Feature-List)
+List of features offered by the Waveyy clone.
 
 ## [Database Schema](https://github.com/MDasch22/react-solo-project/wiki/DataBase-Schema)
-Schema of the PostgresQl Database
+Schema of the PostgresQl Database.
+
+## [API Routes](https://github.com/MDasch22/Waveyy/wiki/API-Routes)
+Routes allowing for connection to the backend database.
 
 ## [State Shape ](https://github.com/MDasch22/react-solo-project/wiki/State-Shape)
 
