@@ -8,6 +8,9 @@ List of features offered by the Waveyy clone.
 ## [Database Schema](https://github.com/MDasch22/react-solo-project/wiki/DataBase-Schema)
 Schema of the PostgresQl Database.
 
+## [React Components](https://github.com/MDasch22/Waveyy/wiki/React-Components)
+All react components used for front end  
+
 ## [API Routes](https://github.com/MDasch22/Waveyy/wiki/API-Routes)
 Routes allowing for connection to the backend database.
 
