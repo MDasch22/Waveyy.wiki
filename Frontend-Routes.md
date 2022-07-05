@@ -10,6 +10,10 @@ Route handling home page display
 * ``` GET /signup```
    * Sign up component
 
+# All Beaches 
+* ``` GET /beaches```
+   * Beaches component
+
 # Individual Beach 
 * ``` GET /beaches/:beachId```
    * Beach page component
