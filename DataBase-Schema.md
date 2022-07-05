@@ -1,7 +1,7 @@
 # Database Schema
 
 
-![image](https://user-images.githubusercontent.com/95194326/176000135-a8d29089-ca4d-47c7-8971-771239968e2f.png)
+![image](https://user-images.githubusercontent.com/95194326/177247113-b010cdfb-8275-4a31-9577-555634c0daca.png)
 
 
 ## Users 
