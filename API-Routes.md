@@ -1,5 +1,4 @@
 # API Routes to DB
-
 ## Session 
 Session API handles for ...
 * ```GET /api/session```
